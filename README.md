@@ -8,7 +8,7 @@
 
 <br />
 
-> 你好！我是 [你的名字]，一个独立开发者。  
+> 你好！我是 Yann，一个独立开发者。  
 > 这里是我的作品目录，点击每个作品查看详细介绍。  
 > Hello! I'm an indie developer. Browse my creations below.
 
@@ -80,14 +80,14 @@
 
 ## 📬 联系我 · Contact
 
-- 📧 反馈: feedback@yourname.com
-- 🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)
-- 💼 商务: biz@yourname.com
+- 📧 反馈: 
+- 🐦 Twitter
+- 💼 商务: 
 
 ---
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=yourusername.yourusername.github.io" />
   <br />
-  <i>© 2024 [你的名字] · 保持创造</i>
+  <i>© 2026 Yann · 保持创造</i>
 </div>
